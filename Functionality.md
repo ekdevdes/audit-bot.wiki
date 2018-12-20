@@ -35,9 +35,9 @@
 16. Audits will come from lighthouse test
 
 # Libraries to use for Reporting Category Tasks
-* **1-5, 7, 11-14, 16** from _Lighthouse_
-* **8** from _XSS Stike_
+* **1-5, 7, 11-14, 16** from [_Lighthouse_](https://www.npmjs.com/package/lighthouse) and/or [_Puppeteer_](https://www.npmjs.com/package/puppeteer)
+* **8** from [_XSS Strike_](https://www.npmjs.com/package/puppeteer)
 * **9** from `npm audit`
-* **10** from _Mozilla Observatory_
-* **6** from _Google PageSpeed
-* **15** from _doiuse_
+* **10** from [_Mozilla Observatory_](https://www.npmjs.com/package/observatory-cli)
+* **6** from [_Google PageSpeed_](https://github.com/addyosmani/psi)
+* **15** from [_doiuse_](https://github.com/anandthakker/doiuse)
