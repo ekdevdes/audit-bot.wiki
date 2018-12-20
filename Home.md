@@ -1,1 +1,5 @@
-Welcome to the audit-bot wiki!
+Welcome to audit-bot wiki! Here's the lay of the land:
+
+* [Functionality](https://github.com/ekdevdes/audit-bot/wiki/Functionality)
+* [General Notes](https://github.com/ekdevdes/audit-bot/wiki/General-Notes)
+* [Data Flow Diagram](https://github.com/ekdevdes/audit-bot/wiki/Data-Flow-Diagram)
