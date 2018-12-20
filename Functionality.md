@@ -1,11 +1,11 @@
-# Functions
+# Reporting Categories
 * Performance
 * Security
 * Best Practices
 * PWAs
 * SEO
 
-# Tasks
+# Reporting Category Tasks
 ## Performance
 1. First meaningful paint
 2. First interactive
@@ -34,7 +34,7 @@
 ## Accessiblity, PWA, SEO
 16. Audits will come from lighthouse test
 
-# Libraries
+# Libraries to use for Reporting Category Tasks
 * **1-5, 7, 11-14, 16** from _Lighthouse_
 * **8** from _XSS Stike_
 * **9** from `npm audit`
